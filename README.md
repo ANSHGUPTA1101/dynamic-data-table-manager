@@ -5,7 +5,7 @@ A fully functional **Dynamic Data Table Manager** built using **React + Redux To
 ---
 
 ## 🚀 Live Demo
-👉 [View Live App](https://YOUR_DEPLOYED_LINK.netlify.app)
+👉(https://dynamicdata-table-manage.netlify.app/)
 
 ---
 
